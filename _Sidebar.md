@@ -12,7 +12,6 @@
 - [表格增强](features/TableEnhancements.md)
 
 ## 🛠️ 高级配置
-- [自定义设置](advanced/custom-settings.md)
 - [快捷键配置](advanced/hotkeys.md)
 - [样式定制](advanced/styling.md)
 
@@ -20,3 +19,5 @@
 - [贡献指南](community/contributing.md)
 - [开发文档](community/development.md)
 - [常见问题](support/faq.md)
+- [故障排除](support/troubleshooting.md)
+- [已知问题](support/known-issues.md)
