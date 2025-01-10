@@ -1,6 +1,6 @@
 # ReadingProgress
 
-## 让在特定的页面控制阅读进度条
+## 在特定的页面控制阅读进度条
 来自@[Ray](https://github.com/Moyf)
 
 ```css
